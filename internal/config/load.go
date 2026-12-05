@@ -28,12 +28,12 @@ const (
 	defaultSupportChannel = "https://t.me/ArcUpdates"
 	defaultStartImage     = "https://graph.org/file/53da2da07394e68711e96-76893b7d22247cde3b.jpg"
 	defaultMaxFileSize    = int64(500 * 1024 * 1024)
-	defaultSongDuration   = int32(3600)
+	defaultSongDuration   = int32(14400)
 	defaultSessionType    = "pyrogram"
 	defaultMaxSessions    = 10
 	defaultAutoPlay       = int32(10)
 	defaultAutoLeave      = true
-	defaultVideoPlayback  = false
+	defaultVideoPlayback  = true
 )
 
 var log = logger.New()
